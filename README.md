@@ -3,7 +3,6 @@
 [![CI](https://github.com/NagaYu/local-pii-masking-api/actions/workflows/ci.yml/badge.svg)](https://github.com/NagaYu/local-pii-masking-api/actions/workflows/ci.yml)
 [![Docker Publish](https://github.com/NagaYu/local-pii-masking-api/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/NagaYu/local-pii-masking-api/actions/workflows/docker-publish.yml)
 [![Docker Hub](https://img.shields.io/docker/pulls/yuta713/local-pii-masking-api.svg)](https://hub.docker.com/r/yuta713/local-pii-masking-api)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 
 A **100% on-device, headless proxy API** that detects Personally Identifiable
@@ -216,7 +215,7 @@ All settings are environment variables with production-safe defaults:
 
 ## Scope & Limitations
 
-This project is an **open-source MVP / reference implementation**. It is
+This project is an **MVP / reference implementation**. It is
 intentionally small and dependency-light. Know these boundaries before relying
 on it:
 
@@ -282,4 +281,8 @@ on it:
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Proprietary — Copyright (c) 2026 Yuta Nagao, all rights reserved.
+This repository is public for evaluation only; no licence to use, copy,
+modify, or distribute is granted. The project is available for
+acquisition or licensing — contact via
+https://nagayu-portfolio.nagayu.workers.dev/en
