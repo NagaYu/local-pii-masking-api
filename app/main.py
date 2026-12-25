@@ -106,7 +106,7 @@ app = FastAPI(
     ),
     lifespan=lifespan,
     contact={"name": "Local Secure Tokenizer"},
-    license_info={"name": "MIT"},
+    license_info={"name": "Proprietary"},
 )
 
 app.add_middleware(
